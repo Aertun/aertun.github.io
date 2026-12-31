@@ -6,7 +6,7 @@ description: Write detection rules with fixtures, import Sigma, trial a rule bef
 lead: Rules with fixtures, Sigma import, a trial ring, and suppressions that end.
 icon: detections
 screens: Detections
-updated: 2026-10-23
+updated: 2026-12-31
 -->
 <ol class="steps">
 <li><h3>Install the shipped rules</h3><pre><code>aertun detect pack install
@@ -18,3 +18,7 @@ aertun detect ring RULE live --because "a week without a false positive"</code><
 <li><h3>Suppress, until a date</h3><pre><code>aertun detect suppress RULE user.name=svc-backup --owner dana --until 2026-12-31 --because "known job"</code></pre></li>
 </ol>
 <p>Correlations raise a finding about several events across rules and platforms, once their window closes; <code>aertun correlate demo</code> shows one end to end.</p>
+<p>An event that comes in late, up to a week after it happened, has the windows it falls in decided again. A run says how many came later than that.</p>
+<h2 id="again">Look again after an update</h2>
+<pre><code>aertun detect run --again 2160h</code></pre>
+<p>Run this once when you come from a version before 0.2.3. Those could pass stored events over without reading them; this reads the last ninety days again, which is all the store keeps unless you told it otherwise. It opens what was missed, opens again what was marked fixed and had come back, and starts no automation for either.</p>
