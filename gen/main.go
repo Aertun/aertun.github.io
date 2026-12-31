@@ -626,7 +626,7 @@ func jsonLD(p, home *Page, g *Group) template.JS {
 func llms(groups []*Group, home *Page) []byte {
 	var b bytes.Buffer
 	fmt.Fprintf(&b, "# aertun\n\n> %s\n\n", home.Desc)
-	b.WriteString("aertun is one Go binary with no third-party dependencies, licensed under Apache-2.0. " +
+	b.WriteString("aertun is one Go binary with no third-party dependencies, licensed under the GNU AGPL, version 3 (AGPL-3.0-only). " +
 		"Source: https://github.com/aertun/aertun\n")
 	for _, g := range groups {
 		fmt.Fprintf(&b, "\n## %s\n\n", g.Name)

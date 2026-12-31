@@ -16,7 +16,7 @@
 <meta property="og:url" content="https://aertun.github.io/proof/revocation/v1/">
 <meta property="og:image" content="https://aertun.github.io/assets/social.png">
 <meta property="og:locale" content="en_GB">
-<meta property="article:modified_time" content="2026-11-15">
+<meta property="article:modified_time" content="2026-12-30">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Aertun proof format: revocation/v1">
 <meta name="twitter:description" content="The in-toto predicate https://aertun.github.io/proof/revocation/v1: what a proof about a revocation claims, its fields, its verdict rule, and how to verify it.">
@@ -28,7 +28,7 @@
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <script>try{var t=localStorage.getItem("vg-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}document.documentElement.classList.add("js")</script>
 <script src="/assets/docs.js" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://aertun.github.io/#project","@type":"Organization","logo":"https://aertun.github.io/assets/mark.png","name":"The aertun project","sameAs":["https://github.com/aertun/aertun"],"url":"https://github.com/aertun"},{"@type":"TechArticle","about":{"@type":"SoftwareApplication","name":"aertun"},"author":{"@id":"https://aertun.github.io/#project"},"dateModified":"2026-11-15","description":"The in-toto predicate https://aertun.github.io/proof/revocation/v1: what a proof about a revocation claims, its fields, its verdict rule, and how to verify it.","headline":"Proof format: a revocation (v1)","image":"https://aertun.github.io/assets/social.png","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"aertun manual","url":"https://aertun.github.io/"},"mainEntityOfPage":"https://aertun.github.io/proof/revocation/v1/","publisher":{"@id":"https://aertun.github.io/#project"},"url":"https://aertun.github.io/proof/revocation/v1/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://aertun.github.io/","name":"aertun manual","position":1},{"@type":"ListItem","name":"revocation/v1","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://aertun.github.io/#project","@type":"Organization","logo":"https://aertun.github.io/assets/mark.png","name":"The aertun project","sameAs":["https://github.com/aertun/aertun"],"url":"https://github.com/aertun"},{"@type":"TechArticle","about":{"@type":"SoftwareApplication","name":"aertun"},"author":{"@id":"https://aertun.github.io/#project"},"dateModified":"2026-12-30","description":"The in-toto predicate https://aertun.github.io/proof/revocation/v1: what a proof about a revocation claims, its fields, its verdict rule, and how to verify it.","headline":"Proof format: a revocation (v1)","image":"https://aertun.github.io/assets/social.png","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"aertun manual","url":"https://aertun.github.io/"},"mainEntityOfPage":"https://aertun.github.io/proof/revocation/v1/","publisher":{"@id":"https://aertun.github.io/#project"},"url":"https://aertun.github.io/proof/revocation/v1/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://aertun.github.io/","name":"aertun manual","position":1},{"@type":"ListItem","name":"revocation/v1","position":2}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -127,7 +127,7 @@
     <p class="lead">The predicate type https://aertun.github.io/proof/revocation/v1, as a proof carries it.</p>
   </header>
   <div class="prose">
-<p>A proof of this kind is an <a href="https://github.com/in-toto/attestation/blob/main/spec/v1/statement.md">in-toto Statement v1</a> in a <a href="https://github.com/secure-systems-lab/dsse">DSSE envelope</a> whose <code>predicateType</code> is this page's address. Every kind is described on <a href="/proofs/">Proofs</a>.</p>
+<p>A proof of this kind is an <a href="https://github.com/in-toto/attestation/blob/main/spec/v1/statement.md">in-toto Statement v1</a> in a <a href="https://github.com/secure-systems-lab/dsse">DSSE envelope</a> whose <code>predicateType</code> is this page's address. Every kind is described on <a href="/proofs/">Proofs</a>. Aertun 0.2.0 and 0.2.1 made this version; it still verifies, and since 0.2.2 Aertun makes <a href="/proof/revocation/v2/">version 2</a>. A proof of this version may say proven of an identity that had not stopped (<a href="https://github.com/aertun/aertun/blob/main/NEWS">NEWS, 0.2.2</a>): make again any you rely on.</p>
 <h2 id="claim">What it claims<a class="anchor" href="#claim" aria-hidden="true" tabindex="-1">#</a></h2>
 <p>After an agent was disabled with the kill switch, or an identity was revoked in another system, no source Aertun collects saw it act from the end of a grace period until the end of the period, and every source that had seen it act in the lookback before was delivering events throughout.</p>
 <h2 id="verdict">Its verdict<a class="anchor" href="#verdict" aria-hidden="true" tabindex="-1">#</a></h2>
@@ -176,7 +176,7 @@ python3 scripts/verifyproof/verify.py PROOF.json proof-key.json     # without Ae
 <p>Both signatures are over DSSE's pre-authentication encoding of the payload: Ed25519 as DSSE defines it, and ML-DSA-65 (FIPS 204) in the context <code>aertun/proof/v1</code>. A signature says which key signed, never whose; whether to trust the key is yours to decide, and <a href="/proofs/#signers">a store's trusted signers</a> say whose it is there. Nothing an author wrote is copied into a proof beyond identifiers and numbers that passed a strict parser.</p>
   </div>
   <footer class="guide-foot">
-    <p class="updated">Updated 2026-11-15 · <a href="https://github.com/aertun/aertun.github.io/blob/main/src/pages/proof--revocation--v1.html">Edit this page on GitHub</a></p>
+    <p class="updated">Updated 2026-12-30 · <a href="https://github.com/aertun/aertun.github.io/blob/main/src/pages/proof--revocation--v1.html">Edit this page on GitHub</a></p>
   </footer>
 </article>
 </main>
@@ -194,7 +194,7 @@ python3 scripts/verifyproof/verify.py PROOF.json proof-key.json     # without Ae
 <footer class="foot">
   <div class="foot-inner">
     <p><strong>Aertun</strong> is the proving ground for AI security work: it checks what AI defenders produce against evidence they did not write, and signs the result. One Go binary, no third-party dependencies.</p>
-    <p>Open source under the <a href="/licence/">Apache License 2.0</a>. This manual describes <code>main</code>. <a href="https://github.com/aertun/aertun">Source</a> · <a href="https://github.com/aertun/aertun/releases">Releases</a> · <a href="https://github.com/aertun/aertun/blob/main/SECURITY.md">Report a vulnerability</a> · <a href="/llms.txt">llms.txt</a></p>
+    <p>Open source under the <a href="/licence/">GNU AGPL, version 3</a>. This manual describes <code>main</code>. <a href="https://github.com/aertun/aertun">Source</a> · <a href="https://github.com/aertun/aertun/releases">Releases</a> · <a href="https://github.com/aertun/aertun/blob/main/SECURITY.md">Report a vulnerability</a> · <a href="/llms.txt">llms.txt</a></p>
   </div>
 </footer>
 </body>
