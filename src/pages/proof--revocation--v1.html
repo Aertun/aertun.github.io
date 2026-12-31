@@ -5,9 +5,9 @@ seo: Aertun proof format: revocation/v1
 description: The in-toto predicate https://aertun.github.io/proof/revocation/v1: what a proof about a revocation claims, its fields, its verdict rule, and how to verify it.
 lead: The predicate type https://aertun.github.io/proof/revocation/v1, as a proof carries it.
 icon: fact_check
-updated: 2026-11-15
+updated: 2026-12-30
 -->
-<p>A proof of this kind is an <a href="https://github.com/in-toto/attestation/blob/main/spec/v1/statement.md">in-toto Statement v1</a> in a <a href="https://github.com/secure-systems-lab/dsse">DSSE envelope</a> whose <code>predicateType</code> is this page's address. Every kind is described on <a href="/proofs/">Proofs</a>.</p>
+<p>A proof of this kind is an <a href="https://github.com/in-toto/attestation/blob/main/spec/v1/statement.md">in-toto Statement v1</a> in a <a href="https://github.com/secure-systems-lab/dsse">DSSE envelope</a> whose <code>predicateType</code> is this page's address. Every kind is described on <a href="/proofs/">Proofs</a>. Aertun 0.2.0 and 0.2.1 made this version; it still verifies, and since 0.2.2 Aertun makes <a href="/proof/revocation/v2/">version 2</a>. A proof of this version may say proven of an identity that had not stopped (<a href="https://github.com/aertun/aertun/blob/main/NEWS">NEWS, 0.2.2</a>): make again any you rely on.</p>
 <h2 id="claim">What it claims</h2>
 <p>After an agent was disabled with the kill switch, or an identity was revoked in another system, no source Aertun collects saw it act from the end of a grace period until the end of the period, and every source that had seen it act in the lookback before was delivering events throughout.</p>
 <h2 id="verdict">Its verdict</h2>

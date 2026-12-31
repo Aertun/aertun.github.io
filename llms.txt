@@ -2,7 +2,7 @@
 
 > Aertun checks what AI defenders produce — detection rules, triage verdicts, investigations — against evidence they did not write, and signs the result.
 
-aertun is one Go binary with no third-party dependencies, licensed under Apache-2.0. Source: https://github.com/aertun/aertun
+aertun is one Go binary with no third-party dependencies, licensed under the GNU AGPL, version 3 (AGPL-3.0-only). Source: https://github.com/aertun/aertun
 
 ## Get started
 
@@ -31,7 +31,7 @@ aertun is one Go binary with no third-party dependencies, licensed under Apache-
 
 - [Detection rules, Sigma and correlations](https://aertun.github.io/detections/): Write detection rules with fixtures, import Sigma, trial a rule before it reaches the queue, correlate across platforms, and suppress noise with an end date.
 - [Automations](https://aertun.github.io/automations/): Automation rules of the form when this happens, do this, in watch, ask or act mode, with limits, approvals by a second person, and sign-in rules for step-up.
-- [Connectors, log sources and feeds](https://aertun.github.io/connectors/): Read Okta, Entra ID, GitHub, KnowBe4, Vanta and more through their APIs, map logs from 17 platforms to one shape, and receive SSF, CAEP and webhook feeds.
+- [Connectors, log sources and feeds](https://aertun.github.io/connectors/): Read Okta, Entra ID, GitHub, KnowBe4, Vanta and more through their APIs, map logs from 22 platforms to one shape, and receive SSF, CAEP and webhook feeds.
 
 ## Exposure
 
@@ -52,4 +52,4 @@ aertun is one Go binary with no third-party dependencies, licensed under Apache-
 
 - [The command line](https://aertun.github.io/cli/): Every Aertun command, grouped as the console's screens are, and the flags every command takes: --json for machines, --root and --token for identity.
 - [AI agents over MCP](https://aertun.github.io/mcp/): Connect an AI agent to Aertun over the Model Context Protocol: twelve operations behind three tools, to read, check proofs and propose, never to act.
-- [Licence: Apache-2.0](https://aertun.github.io/licence/): Aertun is open source under the Apache License 2.0. Use it, change it, embed it in your own product and sell it, with no licence key and nothing held back.
+- [Licence: AGPL-3.0](https://aertun.github.io/licence/): Aertun is open source under the GNU Affero General Public License, version 3. Run it anywhere at no cost; share the source when you share a changed copy.

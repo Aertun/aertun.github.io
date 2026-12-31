@@ -3,7 +3,7 @@
   <url><loc>https://aertun.github.io/start/</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://aertun.github.io/install/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://aertun.github.io/concepts/</loc><lastmod>2026-10-23</lastmod></url>
-  <url><loc>https://aertun.github.io/proofs/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://aertun.github.io/proofs/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://aertun.github.io/agents/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://aertun.github.io/windtunnel/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://aertun.github.io/approvals/</loc><lastmod>2026-11-15</lastmod></url>
@@ -13,7 +13,7 @@
   <url><loc>https://aertun.github.io/intelligence/</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://aertun.github.io/detections/</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://aertun.github.io/automations/</loc><lastmod>2026-10-23</lastmod></url>
-  <url><loc>https://aertun.github.io/connectors/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://aertun.github.io/connectors/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://aertun.github.io/vulnerabilities/</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://aertun.github.io/workforce/</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://aertun.github.io/people/</loc><lastmod>2026-10-23</lastmod></url>
@@ -25,8 +25,8 @@
   <url><loc>https://aertun.github.io/security/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://aertun.github.io/cli/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://aertun.github.io/mcp/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://aertun.github.io/licence/</loc><lastmod>2026-10-23</lastmod></url>
-  <url><loc>https://aertun.github.io/</loc><lastmod>2026-11-15</lastmod></url>
+  <url><loc>https://aertun.github.io/licence/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://aertun.github.io/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://aertun.github.io/proof/adjudication/v1/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://aertun.github.io/proof/breach-scope/v1/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://aertun.github.io/proof/calibration/v1/</loc><lastmod>2026-11-15</lastmod></url>
@@ -42,7 +42,8 @@
   <url><loc>https://aertun.github.io/proof/peer-log/v1/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://aertun.github.io/proof/reconciliation/v1/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://aertun.github.io/proof/referee/v1/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://aertun.github.io/proof/revocation/v1/</loc><lastmod>2026-11-15</lastmod></url>
+  <url><loc>https://aertun.github.io/proof/revocation/v1/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://aertun.github.io/proof/revocation/v2/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://aertun.github.io/proof/sealed/v1/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://aertun.github.io/proof/triage/v1/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://aertun.github.io/proof/verdicts/v1/</loc><lastmod>2026-11-15</lastmod></url>

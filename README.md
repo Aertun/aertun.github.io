@@ -44,7 +44,7 @@ Renaming a guide means changing it in both repositories.
 
 ## Licence
 
-The software and this manual are licensed under the Apache License 2.0; see
-[LICENSE](LICENSE). The interface font is derived from Google Sans Flex (SIL
+The software and this manual are licensed under the GNU AGPL, version 3
+(`AGPL-3.0-only`); see [LICENSE](LICENSE). The interface font is derived from Google Sans Flex (SIL
 Open Font License 1.1, in `assets/fonts`), and the icons are Material Symbols
 (Apache-2.0, in `assets/icons`).
