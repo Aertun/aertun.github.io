@@ -169,7 +169,7 @@ aertun proof revocation --identity okta:00u1 --identity github:dana-ops --at 202
 <tr><td><code>min_period_seconds</code></td><td><code>int</code></td><td>MinPeriod is the shortest period after the grace a proven verdict may cover.</td></tr>
 <tr><td><code>last_in_grace</code></td><td><code>string</code></td><td>The last time it was seen acting in the grace, when it was.</td></tr>
 <tr><td><code>later_use</code></td><td><code>string</code></td><td>The first act after the period, when one is known. Nothing is proven of an identity that acted again.</td></tr>
-<tr><td><code>opened_since</code></td><td><code>string</code></td><td>How far back the sessions and keys it opened were looked for.</td></tr>
+<tr><td><code>opened_since</code></td><td><code>string</code></td><td>How far back the sessions and keys it opened were looked for: ninety days, or as far as the records held go.</td></tr>
 </tbody>
 </table>
 <h3 id="source">Each source<a class="anchor" href="#source" aria-hidden="true" tabindex="-1">#</a></h3>
@@ -181,7 +181,8 @@ aertun proof revocation --identity okta:00u1 --identity github:dana-ops --at 202
 <tr><td><code>seen_in_grace</code></td><td><code>int</code></td><td>How many times it did in the grace.</td></tr>
 <tr><td><code>followed</code></td><td><code>bool</code></td><td>A session the identity opened leads here, so it has to have been listening too.</td></tr>
 <tr><td><code>uses</code>, <code>refused</code></td><td><code>int</code></td><td>Acts after the grace, and attempts it says it refused.</td></tr>
-<tr><td><code>unclear</code></td><td><code>int</code></td><td>Records that name it, or may, and leave open whether it acted. Any of them rules out proven.</td></tr>
+<tr><td><code>sign_ins</code></td><td><code>int</code></td><td>Sign-ins to a console before it was revoked, where nothing else it did was seen. AWS records one in the region that served the page, so silence here since is not asked about, and the claim says so.</td></tr>
+<tr><td><code>unclear</code></td><td><code>int</code></td><td>Records since the grace, up to when the proof was made, that name it, or may, and leave open whether it acted: could not be read, was lost, does not say whether it was let in. Any of them rules out proven.</td></tr>
 <tr><td><code>unfollowed</code></td><td><code>int</code></td><td>Credentials it had opened here that no record would name in use. Any of them rules out proven.</td></tr>
 <tr><td><code>quiet_stretches</code></td><td><code>int</code></td><td>How many stretches of the period it delivered nothing in.</td></tr>
 <tr><td><code>complete</code></td><td><code>bool</code></td><td>Aertun&rsquo;s own log, which holds every act of an agent through it.</td></tr>
